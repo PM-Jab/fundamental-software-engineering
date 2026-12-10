@@ -38,7 +38,7 @@ This is **not** a leetcode track. Each unit is an incident to investigate, not a
 | D15 | Linux-only behaviour (cgroup CPU/memory limits, OOM-kill, network timeouts) runs in **`docker compose` with explicit limits**. Go-vs-Rust benchmarks use the same container setup. | On macOS these incidents do not happen, so they would be fake. Docker Desktop is installed. |
 | D16 | Study workflow: a **`study/go-NN` / `study/rust-NN`** branch per unit. The owner fixes `incident/` in place (history keeps the original) and merges their own study PR into `develop`. | Keeps every attempt reviewable, and gives a green CI check as the finish line. |
 | D17 | Capstones. **Go:** a 30–40 min talk with slides plus a long-form write-up built from the position papers. **Rust:** the migration memo plus a 10 min talk. | The talk is the "proudly present" moment; the write-up is what stays findable afterwards. |
-| D18 | Recheck exception for this repo: separate post-merge rechecks for **S1 and S2 only**. From S3 on, each build session *starts* with a bounded check that the previous slice landed (see §7). It is recorded in the workspace `AGENTS.md`. | Unit slices are self-contained content that proves itself through fail-then-pass acceptance. A whole recheck session per unit would cost more than it catches. |
+| D18 | Recheck exception for this repo: separate post-merge rechecks for **S1 and S2 only**. From S3 on, each build session *starts* with a bounded check that the previous slice landed (see §7). It is recorded in the repository's root `AGENTS.md`. | Unit slices are self-contained content that proves itself through fail-then-pass acceptance. A whole recheck session per unit would cost more than it catches. |
 
 ---
 
